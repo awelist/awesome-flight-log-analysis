@@ -1,41 +1,61 @@
-doc "Awesome Name" {
+doc "Awesome Flight Log Analysis" {
   badges [
     custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
     custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
     custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
     custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
     custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
+  | [![DOI](https://zenodo.org/badge/1020487078.svg)](https://doi.org/10.5281/zenodo.19673351) <br />
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
+  |
   | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
   |
-  | > A curated list of resources for
+  | > A curated list of tools, frameworks, libraries, and resources for analyzing flight logs from drones (UAVs), aircraft, and other aerial vehicles.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
+  | Flight log analysis is essential for understanding flight performance, diagnosing issues, and improving safety in aviation and drone operations. This list is aimed at drone pilots, UAV developers, aviation engineers, and enthusiasts.
   |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "Open-Source Tools" {
+    | - [Flight Review](https://github.com/PX4/flight_review) – Web-based flight log analysis and visualization for PX4 autopilot logs.
+    | - [DroneLogbook Tools](https://github.com/DroneLogbook) – Tools and utilities for managing and analyzing drone logs.
+    | - [Mission Planner](https://github.com/ArduPilot/MissionPlanner) – Ground control station software with flight log analysis features.
+    | - [APM Log Analyzer](https://github.com/ArduPilot/apm_log_analyzer) – Python tool for analyzing ArduPilot log files.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "Frameworks & Libraries" {
+    | - [PyFlightAnalysis](https://github.com/ArduPilot/pyflightanalysis) – Python library for parsing and analyzing flight logs from ArduPilot.
+    | - [MAVExplorer](https://github.com/ArduPilot/MAVExplorer) – Log analysis tool in Python for ArduPilot log files with graphing and scripting.
+    | - [Ulog Analysis Tools](https://github.com/PX4/ulog) – Python scripts for analyzing PX4 ULog files.
+  }
+
+  section "Commercial Tools" {
+    | - [Airdata UAV](https://airdata.com/) – Cloud-based flight log analysis platform supporting DJI, Autel, Parrot, and others.
+    | - [DroneLogbook](https://www.dronelogbook.com/) – Online flight logging and analysis service for UAV pilots and fleets.
+    | - [Exmaps](https://www.exmaps.com/) – Flight tracking and analysis platform for drones.
+    | - [DJI Assistant 2](https://www.dji.com/dji-assistant-2) – Official software for analyzing DJI drone logs.
+  }
+
+  section "Flight Log Formats & Documentation" {
+    | - [PX4 ULog Format](https://docs.px4.io/main/en/dev_log/ulog_file_format.html) – Documentation for PX4 ULog file structure.
+    | - [ArduPilot Dataflash Logs](https://ardupilot.org/copter/docs/common-downloading-and-analyzing-data-logs-in-mission-planner.html) – Guide to ArduPilot log formats and analysis.
+    | - [DJI Flight Log File Types](https://developer.dji.com/documentation/mobile-sdk/ios-tutorial/en/LoggingData.html) – DJI documentation on log files and telemetry data.
+  }
+
+  section "Community & Learning" {
+    | - [PX4 Discuss: Log Analysis](https://discuss.px4.io/c/log-analysis/15) – PX4 community discussions on flight logs.
+    | - [ArduPilot Forums](https://discuss.ardupilot.org/c/flight-logs/16) – Community support for ArduPilot log analysis.
+    | - [UAV Coach Blog](https://uavcoach.com/blog/) – Tutorials and articles about drone data analysis.
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - **[Awesome Open-Source Drone Firmware](https://github.com/awelist/awesome-open-source-drone-firmware)**
+    | - **[Awesome Swarm Drones](https://github.com/awelist/awesome-swarm-drones)**
+    | - **[Awesome UAV Collision Avoidance Systems](https://github.com/awelist/awesome-uav-collision-avoidance-systems)**
   }
 
   section "Contribute" {
@@ -46,16 +66,5 @@ doc "Awesome Name" {
 
   section "License" {
     | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
   }
 }
