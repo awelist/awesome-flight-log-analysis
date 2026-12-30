@@ -57,9 +57,9 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Related Awesome Lists
 
-- **[Awesome Open-Source Drone Firmware](https://github.com/awelist/awesome-open-source-drone-firmware)**
-- **[Awesome Swarm Drones](https://github.com/awelist/awesome-swarm-drones)**
-- **[Awesome UAV Collision Avoidance Systems](https://github.com/awelist/awesome-uav-collision-avoidance-systems)**
+- [Awesome Open-Source Drone Firmware](https://github.com/awelist/awesome-open-source-drone-firmware)
+- [Awesome Swarm Drones](https://github.com/awelist/awesome-swarm-drones)
+- [Awesome UAV Collision Avoidance Systems](https://github.com/awelist/awesome-uav-collision-avoidance-systems)
 
 ## Contribute
 
