@@ -29,12 +29,18 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [DroneLogbook Tools](https://github.com/DroneLogbook) – Tools and utilities for managing and analyzing drone logs.
 - [Mission Planner](https://github.com/ArduPilot/MissionPlanner) – Ground control station software with flight log analysis features.
 - [APM Log Analyzer](https://github.com/ArduPilot/apm_log_analyzer) – Python tool for analyzing ArduPilot log files.
+- [Meala](https://github.com/mealadev/meala) – Open-source UAV flight log database and cross-stack telemetry normalizer for ArduPilot, PX4, and INAV.
+- [uloghaul](https://github.com/mealadev/uloghaul) – Automated flight log ingestion and pipeline tooling for PX4 ULog and telemetry workflows.
+- [flightcheck](https://github.com/mealadev/flightcheck) – Automated post-flight root-cause diagnostics and incident reporting for UAV flight logs.
 
 ## Frameworks & Libraries
 
 - [PyFlightAnalysis](https://github.com/ArduPilot/pyflightanalysis) – Python library for parsing and analyzing flight logs from ArduPilot.
 - [MAVExplorer](https://github.com/ArduPilot/MAVExplorer) – Log analysis tool in Python for ArduPilot log files with graphing and scripting.
 - [Ulog Analysis Tools](https://github.com/PX4/ulog) – Python scripts for analyzing PX4 ULog files.
+- [meala-jupyter](https://github.com/mealadev/meala-jupyter) – Local-first Jupyter and Python toolkit using SQLite and Apache Parquet for flight forensics.
+- [meala-julia](https://github.com/mealadev/meala-julia) – Native Julia GNC, aerospace telemetry analysis, and spectral vibration toolkit.
+- [meala-rs](https://github.com/mealadev/meala-rs) – Rust CLI and edge ingestion library for UAV flight telemetry.
 
 ## Commercial Tools
 
@@ -60,6 +66,9 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Awesome Open-Source Drone Firmware](https://github.com/awelist/awesome-open-source-drone-firmware)
 - [Awesome Swarm Drones](https://github.com/awelist/awesome-swarm-drones)
 - [Awesome UAV Collision Avoidance Systems](https://github.com/awelist/awesome-uav-collision-avoidance-systems)
+- [Awesome UAV Autonomy](https://github.com/awelist/awesome-uav-autonomy)
+- [Awesome UAV Root Cause Analysis](https://github.com/awelist/awesome-uav-root-cause-analysis)
+- [Awesome UAV Flight Test Planning](https://github.com/awelist/awesome-uav-flight-test-planning)
 
 ## Contribute
 
